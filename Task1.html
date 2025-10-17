@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Book n' Cook</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(135deg, #2c3e50, #3498db);
+      color: #fff;
+    }
+    header {
+      background: rgba(0, 0, 0, 0.7);
+      padding: 1rem;
+      text-align: center;
+      font-size: 1.8rem;
+      font-weight: bold;
+    }
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      background: rgba(0, 0, 0, 0.8);
+      padding: 0.5rem;
+    }
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #ffd700;
+    }
+    .container {
+      padding: 1.5rem;
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+    .card {
+      background: rgba(255,255,255,0.1);
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.4);
+      padding: 1rem;
+      text-align: center;
+      color: #fff;
+      transition: transform 0.3s;
+    }
+    .card:hover {
+      transform: translateY(-5px);
+    }
+    .card img {
+      max-width: 100%;
+      height: 180px;
+      object-fit: cover;
+      border-radius: 8px;
+    }
+    h2 {
+      text-align: center;
+      margin: 1rem 0;
+    }
+    footer {
+      text-align: center;
+      padding: 1rem;
+      background: rgba(0, 0, 0, 0.8);
+    }
+  </style>
+</head>
+<body>
+  <header>📚 Book n' Cook 🍲</header>
+  <nav>
+    <a href="#books">Books</a>
+    <a href="#recipes">Recipes</a>
+    <a href="#about">About</a>
+  </nav>
+
+  <!-- Books Section -->
+  <section id="books">
+    <h2>Our Book Collection</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/987654-L.jpg" alt="Indian Polity">
+        <h3>Indian Polity</h3>
+        <p>M. Laxmikanth</p>
+        <p>₹650</p>
+      </div>
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/8225261-L.jpg" alt="To Kill a Mockingbird">
+        <h3>To Kill a Mockingbird</h3>
+        <p>Harper Lee</p>
+        <p>₹399</p>
+      </div>
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/240726-L.jpg" alt="Wings of Fire">
+        <h3>Wings of Fire</h3>
+        <p>A. P. J. Abdul Kalam</p>
+        <p>₹299</p>
+      </div>
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/9253489-L.jpg" alt="The Alchemist">
+        <h3>The Alchemist</h3>
+        <p>Paulo Coelho</p>
+        <p>₹350</p>
+      </div>
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/10618229-L.jpg" alt="Atomic Habits">
+        <h3>Atomic Habits</h3>
+        <p>James Clear</p>
+        <p>₹450</p>
+      </div>
+      <div class="card">
+        <img src="https://covers.openlibrary.org/b/id/10404160-L.jpg" alt="Sapiens">
+        <h3>Sapiens: A Brief History of Humankind</h3>
+        <p>Yuval Noah Harari</p>
+        <p>₹550</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Recipes Section -->
+  <section id="recipes">
+    <h2>Delicious Recipes</h2>
+    <div class="container">
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1601050690597-df16f4f5a5c4" alt="Paneer Butter Masala">
+        <h3>Paneer Butter Masala</h3>
+        <p>Cuisine: Indian</p>
+        <p>Time: 40 mins | Difficulty: Medium</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1528731708534-816fe59f90cb" alt="Pasta Alfredo">
+        <h3>Pasta Alfredo</h3>
+        <p>Cuisine: Italian</p>
+        <p>Time: 25 mins | Difficulty: Easy</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1603898037225-38e9e12f97a2" alt="Chicken Biryani">
+        <h3>Chicken Biryani</h3>
+        <p>Cuisine: Indian</p>
+        <p>Time: 60 mins | Difficulty: Hard</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1627308595229-7830a5c91f9f" alt="Masala Dosa">
+        <h3>Masala Dosa</h3>
+        <p>Cuisine: South Indian</p>
+        <p>Time: 30 mins | Difficulty: Medium</p>
+      </div>
+      <div class="card">
+        <img src="https://images.unsplash.com/photo-1632162430964-5c260b8f57a2" alt="Gulab Jamun">
+        <h3>Gulab Jamun</h3>
+        <p>Cuisine: Indian Dessert</p>
+        <p>Time: 45 mins | Difficulty: Easy</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <h2>About Us</h2>
+    <div class="container">
+      <p>Welcome to <strong>Book n' Cook</strong>! A hybrid platform where you can explore your favorite books and tasty recipes together. Perfect for foodies and book lovers alike. 📖✨🍴</p>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Book n' Cook. All Rights Reserved.</p>
+  </footer>
+</body>
+</html>
